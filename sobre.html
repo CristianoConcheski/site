@@ -1,127 +1,117 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre | Cristiano Concheski</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>sobre</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-    crossorigin="anonymous"></script>
-</head>
+  <body class="page-body">
+    <header class="cabecalho">
+      <nav class="cabecalho-menu">
+        <a class="brand-link" href="index.html">
+          <img class="cabecalho-img" src="./img/logop.png" alt="devcris.con" />
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="project.html" class="nav-link">Projetos</a></li>
+          <li><a href="sobre.html" class="nav-link active">Sobre</a></li>
+          <li><a href="contact.html" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
 
-<body class="sobre">
-  <header class="sobre-header">
-    <nav style="background-color: black; padding: 20px; margin-top: 0">
-      <a href="index.html" style="
-            color: white;
-            font-size: 35px;
-            font-style: arial;
-            text-decoration: none;
-          ">Home</a>
-    </nav>
-  </header>
-  <section class="sobre-section">
-    <h1 class="sobre-h1">Sobre mim</h1>
-    <p class="sobre-p">
-      Olá, meu nome é Cristiano Concheski, tenho 48 anos e sou estudante de
-      Engenharia de Software na Universidade Cesumar. Estou atualmente no 6º
-      semestre do curso.
-      <br /><br />
-      Tenho conhecimentos em HTML, CSS e JavaScript, e estou sempre buscando
-      aprender mais sobre desenvolvimento web. Este portfólio foi criado para
-      demonstrar minhas habilidades e projetos.
-    </p>
-    <hr />
-    <h3 class="sobre-h2">Habilidades</h3>
-  </section>
-
-  <div class="slider">
-
-    <div class="slide-track">
-
-
-
-      <div class="slide">
-        <img src="img/layout/CSS3.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/HTML5.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/JavaScript.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/Git.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/GitHub.png" />
-      </div>
-       <div class="slide">
-        <img src="img/layout/bot.jpeg" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/CSS3.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/HTML5.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/JavaScript.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/Git.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/GitHub.png" />
-      </div>
-       <div class="slide">
-        <img src="img/layout/bot.jpeg" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/CSS3.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/JavaScript.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/HTML5.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/Git.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/GitHub.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/bot.jpeg" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/CSS3.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/JavaScript.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/HTML5.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/Git.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/GitHub.png" />
-      </div>
-      <div class="slide">
-        <img src="img/layout/bot.jpeg" />
-      </div>
-
-
+    <div class="page-title-wrap">
+      <h1 class="page-title">Sobre mim</h1>
+      <p class="page-subtitle">
+        Estudante de Engenharia de Software em transição para a área de tecnologia.
+      </p>
     </div>
-  </div>
-</body>
 
+    <main class="sobre-main">
+      <section class="card-panel">
+        <h2>Trajetória</h2>
+        <p class="sobre-p">
+          Sou estudante de <strong>Engenharia de Software</strong> na <strong>UniCesumar</strong> (6º semestre, previsão de conclusão em dezembro de 2027) e estou em transição para a área de tecnologia depois de mais de 15 anos trabalhando como autônomo em marcenaria artesanal, onde desenvolvi organização para cumprir prazos, cuidado com a qualidade e atendimento próximo a clientes.
+        </p>
+        <p class="sobre-p">
+          Desenvolvo páginas e landing pages responsivas com HTML, CSS e JavaScript publicadas no GitHub Pages, além de um sistema de biblioteca desktop em Java com JavaFX e Maven. Recentemente concluí cursos de fundamentos de IA, IA generativa e agentes de IA.
+        </p>
+        <p class="sobre-p">
+          Busco <strong>estágio</strong> ou <strong>vaga de desenvolvedor júnior</strong> na região de Parobé/Taquara, Novo Hamburgo e Porto Alegre, ou <strong>remoto</strong>.
+        </p>
+      </section>
+
+      <section class="card-panel">
+        <h2>Habilidades Técnicas</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <img src="img/layout/HTML5.png" alt="HTML5" />
+            <span>HTML5</span>
+          </div>
+          <div class="skill-item">
+            <img src="img/layout/CSS3.png" alt="CSS3" />
+            <span>CSS3</span>
+          </div>
+          <div class="skill-item">
+            <img src="img/layout/JavaScript.png" alt="JavaScript" />
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-item">
+            <img src="img/layout/Git.png" alt="Git" />
+            <span>Git</span>
+          </div>
+          <div class="skill-item">
+            <img src="img/layout/GitHub.png" alt="GitHub" />
+            <span>GitHub</span>
+          </div>
+          <div class="skill-item">
+            <img src="img/layout/bot.jpeg" alt="Inteligência Artificial" />
+            <span>IA Aplicada</span>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Java (JavaFX &amp; Maven)</span>
+          <span class="tech-tag">Python (básico)</span>
+          <span class="tech-tag">SQL (básico)</span>
+          <span class="tech-tag">IA Generativa</span>
+          <span class="tech-tag">Agentes de IA</span>
+        </div>
+      </section>
+
+      <section class="card-panel">
+        <h2>Estudos e Certificados</h2>
+        <div class="cert-list">
+          <div class="cert-item">
+            <div>
+              <h3>Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes</h3>
+              <p class="cert-meta">DIO · nov/2026 · Código YCVUS685</p>
+            </div>
+            <a class="aces aces-outline" href="https://www.dio.me/certificate/YCVUS685/share" target="_blank" rel="noopener">Ver credencial</a>
+          </div>
+          <div class="cert-item">
+            <div>
+              <h3>Boas-vindas ao Bradesco Agentes de IA do Zero a Prática</h3>
+              <p class="cert-meta">DIO · nov/2026 · Código EXLCTQWL</p>
+            </div>
+            <a class="aces aces-outline" href="https://www.dio.me/certificate/EXLCTQWL/share" target="_blank" rel="noopener">Ver credencial</a>
+          </div>
+          <div class="cert-item">
+            <div>
+              <h3>Introdução ao Java e seu Ambiente de Desenvolvimento</h3>
+              <p class="cert-meta">DIO · out/2025 · Código P8R2BOFX</p>
+            </div>
+            <a class="aces aces-outline" href="https://dio.me/certificate/P8R2BOFX" target="_blank" rel="noopener">Ver credencial</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Cristiano Concheski — Todos os direitos reservados.</p>
+    </footer>
+  </body>
 </html>
