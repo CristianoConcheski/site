@@ -1,52 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
-<head>
+<html lang="pt-BR">
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact</title>
+    <title>Contato | Cristiano Concheski</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-</head>
+  </head>
 
-<body class="contact">
-    <header class="contact-header">
-        <nav style="background-color: black; padding: 20px">
-            <a href="index.html" style="
-            color: white;
-            font-size: 30px;
-            font-style: arial;
-            text-decoration: none;
-          ">Home</a>
-        </nav>
+  <body class="page-body">
+    <header class="cabecalho">
+      <nav class="cabecalho-menu">
+        <a class="brand-link" href="index.html">
+          <img class="cabecalho-img" src="./img/logop.png" alt="devcris.con" />
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="project.html" class="nav-link">Projetos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contact.html" class="nav-link active">Contato</a></li>
+        </ul>
+      </nav>
     </header>
-    <section class="pagcont">
-        <h1 class="pagcont-whats">
-            <a href=" https://wa.me/5551998020441" target="_blank">
-                <img src="img/download.jpeg" style="height: 50px; width: 50px; padding-right: 15px" />
-            </a>
 
-            <a class="pagcont-whats-n">(51)99802-0441</a>
-        </h1>
-        <br />
-        <hr />
-        <h1 class="pagcont-gith">
-            <img src="img/gith.png" alt="GitHub logo in black and white,"
-                style=" height: 60px; width: 60px" />
-            <p class="pagcont-gi">GitHub</p>
-        </h1>
+    <div class="page-title-wrap">
+      <h1 class="page-title">Contato</h1>
+      <p class="page-subtitle">
+        Aberto a oportunidades de estágio ou vaga de desenvolvedor júnior (região de Parobé/RS, Novo Hamburgo, Porto Alegre ou remoto).
+      </p>
+    </div>
 
+    <main class="contact-main">
+      <div class="contact-grid">
+        <a class="contact-card" href="https://www.linkedin.com/in/cristianoconcheski/" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/cristianoconcheski</span>
+        </a>
 
-        <a class="pagcont-git" href="https://github.com/CristianoConcheski/" target="blank">@CristianoConcheski</a>
-        </h1>
-        <br />
-        <hr />
-        <h1 class="pagcont-email">
-            <p class="pagcont-ema">e-mail:</p>
-            <p class="pagcont-email-em">cris.concheski@gmail.com</p>
-        </h1>
-        <hr />
-    </section>
-</body>
+        <a class="contact-card" href="https://github.com/CristianoConcheski" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/CristianoConcheski</span>
+        </a>
 
+        <a class="contact-card" href="https://wa.me/5551998020441" target="_blank" rel="noopener">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">(51) 99802-0441</span>
+        </a>
+
+        <a class="contact-card" href="mailto:cris.concheski@gmail.com">
+          <span class="contact-label">E-mail</span>
+          <span class="contact-value">cris.concheski@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="cv-highlight">
+        <div>
+          <h2>Currículo em PDF</h2>
+          <p>Versão atualizada de 1 página, formatada para recrutadores e ATS.</p>
+        </div>
+        <a class="btn-primary" href="CV_Cristiano_Concheski.pdf" target="_blank" rel="noopener">Baixar Currículo (PDF)</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Cristiano Concheski — Todos os direitos reservados.</p>
+    </footer>
+  </body>
 </html>
