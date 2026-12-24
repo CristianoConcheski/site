@@ -1,66 +1,63 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cristiano</title>
+    <title>Cristiano Concheski | Portfólio</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
 
   <body class="doc">
-    <!--Efeito de fundo de tela-->
     <canvas id="matrix"></canvas>
-    <!--Rodapé-->
 
     <header class="cabecalho">
       <nav class="cabecalho-menu">
-        <img class="cabecalho-img" src="./img/logop.png" alt="devcris" />
+        <a class="brand-link" href="index.html">
+          <img class="cabecalho-img" src="./img/logop.png" alt="devcris.con" />
+        </a>
         <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
         <ul class="nav-list">
-          <li class="cabecalho-menu-item">
-            <a href="project.html" class="nav-link">Projetos</a>
-          </li>
-          <li class="cabecalho-menu-item">
-            <a href="sobre.html" class="nav-link">Sobre</a>
-          </li>
-          <li class="cabecalho-menu-item">
-            <a href="contact.html" class="nav-link">Contato</a>
-          </li>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="project.html" class="nav-link">Projetos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contact.html" class="nav-link">Contato</a></li>
         </ul>
       </nav>
     </header>
-    <!--Texto principal-->
-    <section class="frase">
-      <h1 class="frase-a">Olá!</h1>
-      <h2 class="frase-b">Eu sou o Cristiano, desenvolvedor front-end.</h2>
-      <h2 class="frase-c">E este é o meu portfólio!</h2>
-    </section>
-    <!--Texto de instrução-->
-    <main class="inicio-m">
-      <aside>
-        <h2 class="chamada">Podemos começar por aqui!</h2>
-        <br />
-        <p>
-          Abaixo, você terá acesso a um exemplo de formulário que foi
-          desenvolvido por mim. O objetivo é demonstrar o uso de HTML, CSS e
-          JavaScript.
 
-          <br />
-          <!--Botão de acesso ao formuário-->
-          <a class="enter" href="formulario.html">Entrar</a>
+    <div class="hero-wrap">
+      <section class="frase">
+        <h1 class="frase-a">Olá!</h1>
+        <h2 class="frase-b">Eu sou o Cristiano Concheski.</h2>
+        <p class="frase-c">
+          Estudante de Engenharia de Software | Desenvolvedor Web | Em busca de estágio ou vaga júnior
         </p>
-      </aside>
+      </section>
 
-      <!--Imagem ilustrativa-->
-      <article>
-        <img class="comp" src="./img/cristiano2.png" alt="pasta" />
-      </article>
-    </main>
+      <main class="inicio-m">
+        <div class="inicio-texto">
+          <h2 class="chamada">Conheça meus projetos</h2>
+          <p>
+            Landing pages publicadas em HTML, CSS e JavaScript no GitHub Pages,
+            um sistema de biblioteca desktop em Java com JavaFX e estudos recentes
+            em inteligência artificial aplicada e agentes de IA.
+          </p>
+          <div class="cta-group">
+            <a class="btn-primary" href="project.html">Ver meus projetos</a>
+            <a class="btn-secondary" href="CV_Cristiano_Concheski.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
+            <a class="btn-secondary" href="https://www.linkedin.com/in/cristianoconcheski/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
 
-    <footer>
-      <h3>&copy; All Right Reserved</h3>
-      <p>Cristiano Concheski</p>
+        <div class="inicio-foto">
+          <img class="comp" src="./img/cristiano2.png" alt="Cristiano Concheski" />
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Cristiano Concheski — Todos os direitos reservados.</p>
     </footer>
   </body>
 </html>
