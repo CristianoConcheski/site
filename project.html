@@ -1,113 +1,206 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
-<head>
+<html lang="pt-BR">
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Layouts</title>
+    <title>Projetos | Cristiano Concheski</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-</head>
+  </head>
 
-<body class="pro">
-    <header class="pro-header">
-        <nav style="background-color: black; padding: 20px">
-            <a href="index.html" style="
-            color: white;
-            font-size: 30px;
-            font-style: arial;
-            text-decoration: none;
-          ">Home</a>
-        </nav>
+  <body class="page-body">
+    <header class="cabecalho">
+      <nav class="cabecalho-menu">
+        <a class="brand-link" href="index.html">
+          <img class="cabecalho-img" src="./img/logop.png" alt="devcris.con" />
+        </a>
+        <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="project.html" class="nav-link active">Projetos</a></li>
+          <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+          <li><a href="contact.html" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <div class="prod">Meus Projetos</div>
+    <div class="page-title-wrap">
+      <h1 class="page-title">Meus Projetos</h1>
+      <p class="page-subtitle">
+        Projetos publicados em HTML, CSS e JavaScript no GitHub Pages e aplicação desktop em Java com JavaFX.
+      </p>
+    </div>
 
     <main class="pro-main">
-        <section class="pro-projects">
-            <article class="pro-project">
-                <div class="frame">
-                    <iframe class="framee" src="https://cristianoconcheski.github.io/SivaDias/">
-                    </iframe>
-                </div>
-                <div class="project-info">
-                    <h2>SilvaDias</h2>
-                    <hr>
-                    <h2>Landing Page para uma indústria de cadeiras desenvolvida com HTML, CSS e JavaScript.</h2>
-                    
-                    <hr>
-                    <h2>Link da Página:</h2>
-                    <a class="aces" href="https://cristianoconcheski.github.io/SivaDias/" target="_blank">Acessar</a>
-                    <hr>
-                    <h2>Link do Repositório:</h2>
-                    <a class="aces" href="https://github.com/CristianoConcheski/SivaDias" target="_blank">Acessar</a>
-                    <hr>    
-                </div>
+      <section class="pro-projects">
+        <article class="pro-project">
+          <div class="frame">
+            <img class="project-preview-img" src="./img/biblioteca-readme.png" alt="README do Sistema de Biblioteca em Java e JavaFX" />
+          </div>
+          <div class="project-info">
+            <h2>Sistema de Biblioteca (Java / JavaFX)</h2>
+            <p class="project-desc">
+              Aplicação desktop com quatro telas (login SHA-256, empréstimos com cálculo de multa, clientes e acervo), validação de CPF e persistência local.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Java 25</span>
+              <span class="tech-tag">JavaFX</span>
+              <span class="tech-tag">Maven</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://github.com/CristianoConcheski/Biblioteca" target="_blank" rel="noopener">Ver código no GitHub</a>
+            </div>
+          </div>
+        </article>
 
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Pag-Barber/" title="Black Fox Barbearia" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Black Fox Barbearia</h2>
+            <p class="project-desc">
+              Landing page institucional responsiva desenvolvida para uma barbearia moderna, com seções de início, serviços e apresentação.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Pag-Barber/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Pag-Barber" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
 
-            </article>
-            <article class="pro-project">
-                     <div class="frame">
-                    <iframe class="framee" src="https://cristianoconcheski.github.io/Slider-1/">
-                    </iframe>
-                </div>
-                <div class="project-info">
-                    <h2>Slider</h2>
-                    <hr>
-                    <h2>Página com modelo de carrossel infinito desenvolvido com HTML e CSS.</h2>
-                    
-                    <hr>
-                    <h2>Link da Página:</h2>
-                    <a class="aces" href="https://cristianoconcheski.github.io/Slider-1/" target="_blank">Acessar</a>
-                    <hr>
-                    <h2>Link do Repositório:</h2>
-                    <a class="aces" href="https://github.com/CristianoConcheski/Slider-1.git" target="_blank">Acessar</a>
-                    <hr>    
-                </div>
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Pag-Pet-Shop/" title="Patinhas Felizes Pet Shop" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Patinhas Felizes — Pet Shop</h2>
+            <p class="project-desc">
+              Landing page responsiva para pet shop apresentando banho e tosa, rações e acessórios, com menu mobile em CSS puro.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Pag-Pet-Shop/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Pag-Pet-Shop" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
 
-            </article>
-              <article class="pro-project">
-                     <div class="frame">
-                    <iframe class="framee" src="https://cristianoconcheski.github.io/Pagina-Cintia/">
-                    </iframe>
-                </div>
-                <div class="project-info">
-                    <h2>Página Cíntia Vanessa</h2>
-                    <hr>
-                    <h2>Landing page personalizada desenvolvida com HTML e CSS.</h2>
-                    
-                    <hr>
-                    <h2>Link da Página:</h2>
-                    <a class="aces" href="https://cristianoconcheski.github.io/Pagina-Cintia/" target="_blank">Acessar</a>
-                    <hr>
-                    <h2>Link do Repositório:</h2>
-                    <a class="aces" href="https://github.com/CristianoConcheski/Pagina-Cintia.git" target="_blank">Acessar</a>
-                    <hr>    
-                </div>
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Pagina-Cintia/" title="Cíntia Vanessa" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Cíntia Vanessa — Revisão e Copywriting</h2>
+            <p class="project-desc">
+              Landing page personalizada para serviços de formatação e correção de TCC, copywriting e revisão de textos.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">SVG</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Pagina-Cintia/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Pagina-Cintia" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
 
-            </article>
-              <article class="pro-project">
-                     <div class="frame">
-                    <iframe class="framee" src="https://cristianoconcheski.github.io/Pag-Barber/">
-                    </iframe>
-                </div>
-                <div class="project-info">
-                    <h2>Página Barbearia</h2>
-                    <hr>
-                    <h2>Landing Page para uma Barbearia desenvolvida com HTML, CSS e JavaScript.</h2>
-                    
-                    <hr>
-                    <h2>Link da Página:</h2>
-                    <a class="aces" href="https://cristianoconcheski.github.io/Pag-Barber/" target="_blank">Acessar</a>
-                    <hr>
-                    <h2>Link do Repositório:</h2>
-                    <a class="aces" href="https://github.com/CristianoConcheski/Pag-Barber" target="_blank">Acessar</a>
-                    <hr>    
-                </div>
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/SivaDias/" title="SilvaDias Indústria de Cadeiras" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>SilvaDias — Indústria de Cadeiras</h2>
+            <p class="project-desc">
+              Landing page para indústria de cadeiras artesanais com galeria interativa de produtos e contato direto via WhatsApp.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/SivaDias/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/SivaDias" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
 
-            </article>
-            <!-- Adicione mais projetos conforme necessário --> 
-        </section>
-</body>
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Pagina-moveis-start/" title="Madeira Nobre Móveis em MDF" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Madeira Nobre — Móveis em MDF</h2>
+            <p class="project-desc">
+              Landing page responsiva para fábrica de móveis planejados em MDF sob medida, com navegação mobile em CSS puro.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Pagina-moveis-start/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Pagina-moveis-start" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
 
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Pagina-FetterdeOxala/" title="Babalorixá Rodrigo de Oxalá" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Babalorixá Rodrigo de Oxalá</h2>
+            <p class="project-desc">
+              Landing page institucional com seções sobre, serviços e funcionamento do atendimento.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Pagina-FetterdeOxala/" target="_blank" rel="noopener">Acessar página</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Pagina-FetterdeOxala" target="_blank" rel="noopener">Repositório</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pro-project">
+          <div class="frame">
+            <iframe class="framee" src="https://cristianoconcheski.github.io/Slider-1/" title="Slider de Imagens" loading="lazy"></iframe>
+          </div>
+          <div class="project-info">
+            <h2>Slider &amp; Formulário de Demonstração</h2>
+            <p class="project-desc">
+              Estudos práticos de front-end: carrossel contínuo de imagens e formulário web com validação de e-mail em JavaScript.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a class="aces" href="https://cristianoconcheski.github.io/Slider-1/" target="_blank" rel="noopener">Acessar Slider</a>
+              <a class="aces aces-outline" href="https://github.com/CristianoConcheski/Slider-1" target="_blank" rel="noopener">Repositório</a>
+              <a class="aces aces-outline" href="formulario.html">Ver Formulário</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Cristiano Concheski — Todos os direitos reservados.</p>
+    </footer>
+  </body>
 </html>
